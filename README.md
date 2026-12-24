@@ -2,7 +2,10 @@
 
 ![Ecommerce Studio hero](assets/hero.svg)
 
-**Sell more, with less busywork.**
+**Storefront, catalogue, marketing and operations — each with a named owner.**
+
+> Proof: 19 named agents from ShopBuilder to SupplierLink, a local mission planner with routing evals, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
