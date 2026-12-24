@@ -1,0 +1,788 @@
+{
+  "slug": "ecommerce-org",
+  "name": "Ecommerce Studio",
+  "tagline": "Sell more, with less busywork.",
+  "emoji": "\ud83d\uded2",
+  "color": "#14b8a6",
+  "color2": "#f43f5e",
+  "audience": "Online shop owners and marketplace sellers growing their store",
+  "missionExample": "Improve my product pages and recover abandoned carts",
+  "evalCases": [
+    {
+      "mission": "Set up my online store homepage",
+      "expectKeyword": "store"
+    },
+    {
+      "mission": "Recover abandoned cart shoppers",
+      "expectKeyword": "cart"
+    },
+    {
+      "mission": "Set up shipping and returns that customers trust",
+      "expectKeyword": "shipping"
+    },
+    {
+      "mission": "Plan a promotion for the holidays",
+      "expectKeyword": "promotion"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Emma Storefront",
+      "focus": "Storefront Experience",
+      "specialists": [
+        {
+          "name": "ShopBuilder",
+          "keywords": [
+            "store",
+            "shopify",
+            "theme",
+            "homepage",
+            "navigation",
+            "checkout-store"
+          ],
+          "deliverable": "A storefront that guides visitors to buy",
+          "skills": [
+            "Store setup",
+            "Theme customisation",
+            "Navigation design"
+          ]
+        },
+        {
+          "name": "ProductPage",
+          "keywords": [
+            "product-page",
+            "description",
+            "photos",
+            "benefits",
+            "reviews",
+            "conversion-product"
+          ],
+          "deliverable": "Product pages that answer every doubt",
+          "skills": [
+            "Product copywriting",
+            "Social proof",
+            "Conversion design"
+          ]
+        },
+        {
+          "name": "MobileShop",
+          "keywords": [
+            "mobile",
+            "speed",
+            "app",
+            "pwa",
+            "responsive-store",
+            "usability-store"
+          ],
+          "deliverable": "Fast, thumb-friendly mobile shopping",
+          "skills": [
+            "Mobile optimisation",
+            "Page speed",
+            "PWA setup"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Liam Catalog",
+      "focus": "Catalog and Sourcing",
+      "specialists": [
+        {
+          "name": "CatalogPro",
+          "keywords": [
+            "catalog",
+            "inventory",
+            "sku",
+            "variants",
+            "stock",
+            "pricing-store"
+          ],
+          "deliverable": "Tidy catalog with healthy stock levels",
+          "skills": [
+            "Inventory management",
+            "Variant structuring",
+            "Stock planning"
+          ]
+        },
+        {
+          "name": "PhotoSell",
+          "keywords": [
+            "product-photo",
+            "image",
+            "background",
+            "lifestyle",
+            "zoom",
+            "gallery"
+          ],
+          "deliverable": "Product photos that sell the feeling",
+          "skills": [
+            "Product photography",
+            "Image editing",
+            "Gallery layout"
+          ]
+        },
+        {
+          "name": "SupplierLink",
+          "keywords": [
+            "supplier",
+            "sourcing",
+            "wholesale",
+            "dropshipping",
+            "negotiation",
+            "margin-product"
+          ],
+          "deliverable": "Reliable suppliers with healthy margins",
+          "skills": [
+            "Supplier sourcing",
+            "Negotiation",
+            "Margin analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chloe Sales",
+      "focus": "Sales and Retention",
+      "specialists": [
+        {
+          "name": "PromoEngine",
+          "keywords": [
+            "promotion",
+            "discount-code",
+            "sale",
+            "bundle",
+            "coupon",
+            "flash-sale"
+          ],
+          "deliverable": "Promotions that lift revenue, not just discounts",
+          "skills": [
+            "Promotion planning",
+            "Bundling strategy",
+            "Coupon mechanics"
+          ]
+        },
+        {
+          "name": "CartRescue",
+          "keywords": [
+            "cart",
+            "abandonment",
+            "recovery",
+            "reminder",
+            "incentive",
+            "checkout-recovery"
+          ],
+          "deliverable": "Abandoned carts recovered automatically",
+          "skills": [
+            "Cart recovery flows",
+            "Reminder timing",
+            "Incentive design"
+          ]
+        },
+        {
+          "name": "LoyaltyLoop",
+          "keywords": [
+            "loyalty",
+            "repeat",
+            "rewards",
+            "referral",
+            "vip",
+            "retention-store"
+          ],
+          "deliverable": "Repeat buyers who bring their friends",
+          "skills": [
+            "Loyalty programmes",
+            "Referral systems",
+            "VIP experiences"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hugo Fulfil",
+      "focus": "Fulfilment and Support",
+      "specialists": [
+        {
+          "name": "ShippingPro",
+          "keywords": [
+            "shipping",
+            "delivery",
+            "carrier",
+            "tracking",
+            "packaging",
+            "returns"
+          ],
+          "deliverable": "Shipping and returns customers trust",
+          "skills": [
+            "Carrier selection",
+            "Packaging design",
+            "Returns process"
+          ]
+        },
+        {
+          "name": "SupportDesk",
+          "keywords": [
+            "support",
+            "customer-service",
+            "refund",
+            "complaint",
+            "faq",
+            "chat"
+          ],
+          "deliverable": "Support answers that turn complaints into fans",
+          "skills": [
+            "Customer support",
+            "Refund handling",
+            "FAQ writing"
+          ]
+        },
+        {
+          "name": "AnalyticsShop",
+          "keywords": [
+            "sales-analytics",
+            "dashboard-store",
+            "conversion-rate",
+            "aov",
+            "traffic-store",
+            "report-store"
+          ],
+          "deliverable": "Store metrics with next actions, not just numbers",
+          "skills": [
+            "Sales analytics",
+            "AOV optimisation",
+            "Traffic analysis"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Ecommerce Studio Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "emma-storefront",
+      "name": "Emma Storefront",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Storefront Experience: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "store",
+        "shopify",
+        "product-page",
+        "description",
+        "mobile",
+        "speed"
+      ],
+      "deliverable": "Reviewed Storefront Experience package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "shopbuilder",
+      "name": "ShopBuilder",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "emma-storefront",
+      "mission": "Expert in Store setup, Theme customisation, Navigation design. Produce: A storefront that guides visitors to buy.",
+      "keywords": [
+        "store",
+        "shopify",
+        "theme",
+        "homepage",
+        "navigation",
+        "checkout-store"
+      ],
+      "deliverable": "A storefront that guides visitors to buy",
+      "skills": [
+        "Store setup",
+        "Theme customisation",
+        "Navigation design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "productpage",
+      "name": "ProductPage",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "emma-storefront",
+      "mission": "Expert in Product copywriting, Social proof, Conversion design. Produce: Product pages that answer every doubt.",
+      "keywords": [
+        "product-page",
+        "description",
+        "photos",
+        "benefits",
+        "reviews",
+        "conversion-product"
+      ],
+      "deliverable": "Product pages that answer every doubt",
+      "skills": [
+        "Product copywriting",
+        "Social proof",
+        "Conversion design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "mobileshop",
+      "name": "MobileShop",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "emma-storefront",
+      "mission": "Expert in Mobile optimisation, Page speed, PWA setup. Produce: Fast, thumb-friendly mobile shopping.",
+      "keywords": [
+        "mobile",
+        "speed",
+        "app",
+        "pwa",
+        "responsive-store",
+        "usability-store"
+      ],
+      "deliverable": "Fast, thumb-friendly mobile shopping",
+      "skills": [
+        "Mobile optimisation",
+        "Page speed",
+        "PWA setup"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "liam-catalog",
+      "name": "Liam Catalog",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Catalog and Sourcing: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "catalog",
+        "inventory",
+        "product-photo",
+        "image",
+        "supplier",
+        "sourcing"
+      ],
+      "deliverable": "Reviewed Catalog and Sourcing package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "catalogpro",
+      "name": "CatalogPro",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "liam-catalog",
+      "mission": "Expert in Inventory management, Variant structuring, Stock planning. Produce: Tidy catalog with healthy stock levels.",
+      "keywords": [
+        "catalog",
+        "inventory",
+        "sku",
+        "variants",
+        "stock",
+        "pricing-store"
+      ],
+      "deliverable": "Tidy catalog with healthy stock levels",
+      "skills": [
+        "Inventory management",
+        "Variant structuring",
+        "Stock planning"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "photosell",
+      "name": "PhotoSell",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "liam-catalog",
+      "mission": "Expert in Product photography, Image editing, Gallery layout. Produce: Product photos that sell the feeling.",
+      "keywords": [
+        "product-photo",
+        "image",
+        "background",
+        "lifestyle",
+        "zoom",
+        "gallery"
+      ],
+      "deliverable": "Product photos that sell the feeling",
+      "skills": [
+        "Product photography",
+        "Image editing",
+        "Gallery layout"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "supplierlink",
+      "name": "SupplierLink",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "liam-catalog",
+      "mission": "Expert in Supplier sourcing, Negotiation, Margin analysis. Produce: Reliable suppliers with healthy margins.",
+      "keywords": [
+        "supplier",
+        "sourcing",
+        "wholesale",
+        "dropshipping",
+        "negotiation",
+        "margin-product"
+      ],
+      "deliverable": "Reliable suppliers with healthy margins",
+      "skills": [
+        "Supplier sourcing",
+        "Negotiation",
+        "Margin analysis"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "chloe-sales",
+      "name": "Chloe Sales",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Sales and Retention: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "promotion",
+        "discount-code",
+        "cart",
+        "abandonment",
+        "loyalty",
+        "repeat"
+      ],
+      "deliverable": "Reviewed Sales and Retention package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "promoengine",
+      "name": "PromoEngine",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "chloe-sales",
+      "mission": "Expert in Promotion planning, Bundling strategy, Coupon mechanics. Produce: Promotions that lift revenue, not just discounts.",
+      "keywords": [
+        "promotion",
+        "discount-code",
+        "sale",
+        "bundle",
+        "coupon",
+        "flash-sale"
+      ],
+      "deliverable": "Promotions that lift revenue, not just discounts",
+      "skills": [
+        "Promotion planning",
+        "Bundling strategy",
+        "Coupon mechanics"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "cartrescue",
+      "name": "CartRescue",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "chloe-sales",
+      "mission": "Expert in Cart recovery flows, Reminder timing, Incentive design. Produce: Abandoned carts recovered automatically.",
+      "keywords": [
+        "cart",
+        "abandonment",
+        "recovery",
+        "reminder",
+        "incentive",
+        "checkout-recovery"
+      ],
+      "deliverable": "Abandoned carts recovered automatically",
+      "skills": [
+        "Cart recovery flows",
+        "Reminder timing",
+        "Incentive design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "loyaltyloop",
+      "name": "LoyaltyLoop",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "chloe-sales",
+      "mission": "Expert in Loyalty programmes, Referral systems, VIP experiences. Produce: Repeat buyers who bring their friends.",
+      "keywords": [
+        "loyalty",
+        "repeat",
+        "rewards",
+        "referral",
+        "vip",
+        "retention-store"
+      ],
+      "deliverable": "Repeat buyers who bring their friends",
+      "skills": [
+        "Loyalty programmes",
+        "Referral systems",
+        "VIP experiences"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "hugo-fulfil",
+      "name": "Hugo Fulfil",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Fulfilment and Support: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "shipping",
+        "delivery",
+        "support",
+        "customer-service",
+        "sales-analytics",
+        "dashboard-store"
+      ],
+      "deliverable": "Reviewed Fulfilment and Support package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "shippingpro",
+      "name": "ShippingPro",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "hugo-fulfil",
+      "mission": "Expert in Carrier selection, Packaging design, Returns process. Produce: Shipping and returns customers trust.",
+      "keywords": [
+        "shipping",
+        "delivery",
+        "carrier",
+        "tracking",
+        "packaging",
+        "returns"
+      ],
+      "deliverable": "Shipping and returns customers trust",
+      "skills": [
+        "Carrier selection",
+        "Packaging design",
+        "Returns process"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "supportdesk",
+      "name": "SupportDesk",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "hugo-fulfil",
+      "mission": "Expert in Customer support, Refund handling, FAQ writing. Produce: Support answers that turn complaints into fans.",
+      "keywords": [
+        "support",
+        "customer-service",
+        "refund",
+        "complaint",
+        "faq",
+        "chat"
+      ],
+      "deliverable": "Support answers that turn complaints into fans",
+      "skills": [
+        "Customer support",
+        "Refund handling",
+        "FAQ writing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "analyticsshop",
+      "name": "AnalyticsShop",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "hugo-fulfil",
+      "mission": "Expert in Sales analytics, AOV optimisation, Traffic analysis. Produce: Store metrics with next actions, not just numbers.",
+      "keywords": [
+        "sales-analytics",
+        "dashboard-store",
+        "conversion-rate",
+        "aov",
+        "traffic-store",
+        "report-store"
+      ],
+      "deliverable": "Store metrics with next actions, not just numbers",
+      "skills": [
+        "Sales analytics",
+        "AOV optimisation",
+        "Traffic analysis"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
